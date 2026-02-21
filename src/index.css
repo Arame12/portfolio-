@@ -1,3 +1,11 @@
+/* Ce fichier CSS importe Tailwind et ses styles de base */
+
+/* Les 3 lignes ci-dessous importent toutes les classes Tailwind */
+@tailwind base;      /* Styles de base (reset CSS) */
+@tailwind components; /* Classes de composants */
+@tailwind utilities;  /* Classes utilitaires (flex, grid, colors, etc.) */
+
+/* Vous pouvez ajouter vos styles personnalisés ici */
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -5,9 +13,4 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
 }
